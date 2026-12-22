@@ -20,6 +20,7 @@ for(const entry of entries.filter(e=>e.kind==='seo')){
   assert.ok(html.includes('media="print" onload="this.media=\'all\';this.onload=null"'), `${entry.id}: font CSS must not block first paint`);
   assert.match(html, /<noscript><link rel="stylesheet" href="https:\/\/fonts.googleapis.com/, `${entry.id}: fonts must work without JavaScript`);
   assert.equal(/href=["'][^"']*\.html(?:[?#][^"']*)?["']/.test(html), false, `${entry.id}: legacy internal link in rendered page`);
+  assert.equal(html.includes('&amp;amp;'), false, `${entry.id}: double-escaped link loses inquiry source and preselected fields`);
   assert.equal((html.match(/<title>/g)||[]).length,1,entry.id);
   assert.ok(html.includes(`<title>${escape(data.title)}</title>`),`${entry.id}: title`);
   for(const [attribute,key,value] of [['name','description',data.description],['property','og:title',data.shareTitle||data.title],['property','og:description',data.shareDescription||data.description],['name','twitter:title',data.shareTitle||data.title],['name','twitter:description',data.shareDescription||data.description]]){

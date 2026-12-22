@@ -50,8 +50,8 @@ const items = [
     "coverHeight": 406,
     "summary": "動土典禮、上樑儀式與開場戰鼓",
     "plan": {
-      "href": "/landing/opening-lion-dance",
-      "label": "開幕舞獅表演"
+      "href": "/landing/groundbreaking-lion-dance",
+      "label": "動土上樑舞獅表演"
     }
   },
   {
@@ -61,8 +61,8 @@ const items = [
     "coverHeight": 720,
     "summary": "百貨春節、週年慶與祥獅跳高樁",
     "plan": {
-      "href": "/landing/company-event-lion-dance",
-      "label": "企業活動舞獅表演"
+      "href": "/landing/new-year-lion-dance",
+      "label": "新春開工舞獅表演"
     }
   },
   {

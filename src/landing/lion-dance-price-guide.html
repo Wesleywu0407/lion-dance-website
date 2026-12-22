@@ -16,8 +16,8 @@
   <link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="../favicon-180.png">
   <meta name="theme-color" content="#181311">
-  <link rel="stylesheet" href="../css/style.css?v=20261108-polish1">
-  <link rel="stylesheet" href="../css/pages/landing.css?v=20261108-polish1">
+  <link rel="stylesheet" href="../css/style.css?v=20261222-leads1">
+  <link rel="stylesheet" href="../css/pages/landing.css?v=20261222-leads1">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -58,6 +58,7 @@
 }
   </script>
   <script type="application/ld+json">{{ priceFaq | faqJsonLd | safe }}</script>
+  {% include "business-jsonld.njk" %}
 </head>
 <body class="landing-page">
   {% set landingPage = landing["lion-dance-price-guide"] %}
@@ -71,7 +72,8 @@
         contactHref: "/pages/contact?source=landing-price-guide",
         ctaTitle: pricing.ctaTitle,
         ctaText: pricing.ctaText,
-        priceFaq: true,
+        faq: priceFaq,
+        faqTitle: "舞獅表演報價常見問題",
         sceneTitle: "舞獅演出實況",
         photos: [
       { img: "%E7%A5%A5%E7%8D%85%E7%8D%BB%E7%91%9E", alt: "祥獅獻瑞開幕舞獅採青表演", w: 720, h: 540, caption: "祥獅獻瑞與採青儀式" },
@@ -85,6 +87,6 @@
     {% include "footer.njk" %}
   </div>
   <script src="../backend-config.js?v=20260728-bp1"></script>
-  <script src="../script.js?v=20261108-polish1" defer></script>
+  <script src="../script.js?v=20261222-leads1" defer></script>
 </body>
 </html>

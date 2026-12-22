@@ -2,7 +2,7 @@
     順序：麵包屑＋標題＋說明 → 規劃重點與行動 → 照片（點擊放大）→ 推薦方案與其他案例 → 收尾行動。
     照片網址一律經 galleryThumbnail / galleryFull / gallerySrcset，後台上傳的照片才會走自動產生的尺寸。 -#}
 {%- set context = galleryContexts[gallery.key] -%}
-{%- set contactHref = "/pages/contact?eventType=" + (context.eventType if context else "") + "&amp;source=gallery-" + gallery.key -%}
+{%- set contactHref = "/pages/contact?eventType=" + (context.eventType if context else "") + "&source=gallery-" + gallery.key -%}
 {%- set indexEntry = galleryIndex.byKey[gallery.key] -%}
 
 <section class="gl-album-hero" aria-labelledby="album-title">

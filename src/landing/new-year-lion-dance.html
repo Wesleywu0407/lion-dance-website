@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  {% set pageSeo = seo["landing-new-year-lion-dance"] %}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  {% include "seo-meta.njk" %}
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://nansiengtaiwan.com/landing/new-year-lion-dance">
+  <meta property="og:site_name" content="臺灣南仙龍獅體育會">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nansiengtaiwan.com/landing/new-year-lion-dance">
+  {% include "fonts.njk" %}
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../favicon-180.png">
+  <meta name="theme-color" content="#181311">
+  <link rel="stylesheet" href="../css/style.css?v=20261222-leads1">
+  <link rel="stylesheet" href="../css/pages/landing.css?v=20261222-leads1">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://nansiengtaiwan.com/landing/new-year-lion-dance#webpage",
+      "url": "https://nansiengtaiwan.com/landing/new-year-lion-dance",
+      "name": {{ pageSeo.title | jsonScript | safe }},
+      "description": {{ pageSeo.description | jsonScript | safe }},
+      "inLanguage": "zh-Hant",
+      "isPartOf": {
+        "@id": "https://nansiengtaiwan.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://nansiengtaiwan.com/landing/new-year-lion-dance#breadcrumb"
+      },
+      "about": {
+        "@id": "https://nansiengtaiwan.com/landing/new-year-lion-dance#service"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://nansiengtaiwan.com/landing/new-year-lion-dance#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首頁",
+          "item": "https://nansiengtaiwan.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "新春開工舞獅表演",
+          "item": "https://nansiengtaiwan.com/landing/new-year-lion-dance"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://nansiengtaiwan.com/landing/new-year-lion-dance#service",
+      "name": "新春開工舞獅表演",
+      "description": "為公司開工、新春團拜、店家開市與百貨走春安排祥獅採青、戰鼓、文武財神與梅花樁獅演出。",
+      "serviceType": "新春開工舞獅表演",
+      "url": "https://nansiengtaiwan.com/landing/new-year-lion-dance",
+      "provider": {
+        "@id": "https://nansiengtaiwan.com/#localbusiness"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "臺灣"
+      },
+      "audience": [
+        {
+          "@type": "Audience",
+          "audienceType": "新春開工"
+        },
+        {
+          "@type": "Audience",
+          "audienceType": "新春團拜"
+        },
+        {
+          "@type": "Audience",
+          "audienceType": "百貨春節活動"
+        },
+        {
+          "@type": "Audience",
+          "audienceType": "店家開市"
+        }
+      ],
+      "availableLanguage": [
+        "zh-Hant"
+      ]
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">{{ landingFaq["new-year-lion-dance"] | faqJsonLd | safe }}</script>
+  {% include "business-jsonld.njk" %}
+</head>
+<body class="landing-page">
+  {% set landingPage = landing["new-year-lion-dance"] %}
+  <div class="page-shell">
+    {% include "header.njk" %}
+
+    <main id="main-content">
+      {% set lp = {
+        crumb: "新春開工舞獅表演",
+        points: landingPage.blocks,
+        contactHref: "/pages/contact?eventType=festival&service=item-auspicious-lion&source=landing-new-year",
+        ctaTitle: landingPage.ctaTitle,
+        ctaText: landingPage.ctaText,
+        faq: landingFaq[landingPage.key],
+        photos: [
+      { img: "%E7%A5%A5%E7%8D%85%E7%8D%BB%E7%91%9E", alt: "兩頭紅色醒獅在商場前準備採青", w: 720, h: 540, caption: "祥獅獻瑞與採青" },
+      { img: "%E7%99%BE%E8%B2%A8%E6%98%A5%E7%AF%80%E5%91%A8%E5%B9%B4%E6%85%B6/%E5%A4%A7%E8%91%89%E9%AB%98%E5%B3%B6%E5%B1%8B%E6%96%B0%E6%98%A5%E8%A1%A8%E6%BC%94%E7%A5%A5%E7%8D%85%E8%B7%B3%E6%A2%85%E8%8A%B1%E6%A8%81", alt: "黃色醒獅在大葉高島屋新春活動站上梅花樁", w: 463, h: 720, caption: "大葉高島屋新春表演・祥獅跳梅花樁" },
+      { img: "%E9%96%8B%E5%B9%95%E9%96%8B%E5%B7%A5/%E6%96%87%E6%AD%A6%E8%B2%A1%E7%A5%9E%E8%BF%8E%E6%96%B0%E6%98%A5", alt: "文武財神在賣場向顧客賀新春並合影", w: 540, h: 720, caption: "文武財神迎新春" }
+        ]
+      } %}
+      {% include "landing-body.njk" %}
+    </main>
+
+    {% include "footer.njk" %}
+  </div>
+  <script src="../backend-config.js?v=20260728-bp1"></script>
+  <script src="../script.js?v=20261222-leads1" defer></script>
+</body>
+</html>

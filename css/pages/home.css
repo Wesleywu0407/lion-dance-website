@@ -46,6 +46,156 @@
   background: rgba(250, 236, 231, 0.55);
 }
 
+.home-page .hero-content {
+  max-width: 44rem;
+}
+
+.hero .hero-brand {
+  margin: 0 0 0.9rem;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
+}
+
+.home-page .hero-title {
+  font-size: clamp(3rem, 6.4vw, 5.25rem);
+  line-height: 1.12;
+}
+
+.home-page .hero-tagline {
+  max-width: 26em;
+  line-height: 1.7;
+  letter-spacing: 0.04em;
+}
+
+/* 主行動要在第一時間可見可點，不等進場動畫 */
+.home-page .hero h1,
+.home-page .hero p,
+.home-page .hero .cta-group {
+  animation: none;
+}
+
+/* ── 演出現場：hero 下方一條深色實績帶 ── */
+.hm-proof {
+  padding: 28px 0;
+  background: var(--hm-dark);
+  color: var(--hm-dark-ink);
+}
+
+.hm-proof-inner {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 12px 40px;
+  align-items: center;
+}
+
+.hm-proof-title {
+  margin: 0;
+  color: var(--gold);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.hm-proof ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hm-proof a {
+  display: inline-block;
+  padding: 10px 0;
+  color: var(--hm-dark-ink);
+  font-family: var(--font-serif);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.hm-proof a:hover,
+.hm-proof a:focus-visible {
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-underline-offset: 6px;
+}
+
+/* ── 常見問題 ── */
+.hm-faq {
+  border-top: 1px solid var(--hm-rule);
+}
+
+.hm-faq-list {
+  border-top: 1px solid var(--hm-rule);
+}
+
+.hm-faq-list details {
+  border-bottom: 1px solid var(--hm-rule);
+}
+
+.hm-faq-list summary {
+  position: relative;
+  padding: 22px 40px 22px 0;
+  color: var(--ink);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.6;
+  list-style: none;
+  cursor: pointer;
+}
+
+.hm-faq-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.hm-faq-list summary::after {
+  content: "+";
+  position: absolute;
+  top: 50%;
+  right: 4px;
+  color: var(--accent);
+  font-size: 1.375rem;
+  font-weight: 400;
+  transform: translateY(-50%);
+}
+
+.hm-faq-list details[open] summary::after {
+  content: "−";
+}
+
+.hm-faq-list details p {
+  max-width: 38em;
+  margin: 0 0 24px;
+  color: var(--ink-soft);
+  line-height: 1.9;
+}
+
+.hm-inline-link {
+  color: var(--ink);
+  font-weight: 700;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 760px) {
+  .hm-proof-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .hm-proof ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 16px;
+  }
+
+  .hm-proof a {
+    font-size: 1rem;
+  }
+}
+
 /* ── 共用 ── */
 .hm-shell {
   width: min(calc(100% - 80px), 1180px);

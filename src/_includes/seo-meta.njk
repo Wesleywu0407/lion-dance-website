@@ -1,4 +1,5 @@
 <title>{{ pageSeo.title | escape }}</title>
+  <meta name="robots" content="max-image-preview:large">
   <meta name="description" content="{{ pageSeo.description | escape }}">
   <meta property="og:title" content="{{ (pageSeo.shareTitle or pageSeo.title) | escape }}">
   <meta property="og:description" content="{{ (pageSeo.shareDescription or pageSeo.description) | escape }}">
