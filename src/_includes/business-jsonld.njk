@@ -1,0 +1,19 @@
+{#- 商家資料節點：給沒有完整 @graph 的頁面使用，讓該頁 Service 的 provider（#localbusiness）
+    在同一頁就能對應到名稱、電話與服務範圍。 -#}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "{{ site.siteUrl }}/#localbusiness",
+  "name": {{ site.name | jsonScript | safe }},
+  "alternateName": {{ site.nameEn | jsonScript | safe }},
+  "url": "{{ site.siteUrl }}/",
+  "telephone": "+886-922-140-496",
+  "image": "{{ site.siteUrl }}/images/og-cover.jpg",
+  "logo": "{{ site.siteUrl }}/favicon.png",
+  "priceRange": "依活動需求報價",
+  "address": { "@type": "PostalAddress", "addressCountry": "TW", "addressRegion": "台北市" },
+  "areaServed": { "@type": "Country", "name": "台灣" },
+  "sameAs": [{{ site.facebookUrl | jsonScript | safe }}]
+}
+</script>

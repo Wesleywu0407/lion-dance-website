@@ -20,6 +20,11 @@ test('accepts a complete inquiry', () => {
   assert.deepEqual(result.errors, {});
 });
 
+test('accepts an inquiry without a free-text message', () => {
+  const result = validateInquiry(normalizeInquiry({ ...validInput, message: '' }));
+  assert.equal(result.valid, true);
+});
+
 test('requires at least one contact method', () => {
   const result = validateInquiry(normalizeInquiry({ ...validInput, phone: '', lineId: '', email: '' }));
   assert.equal(result.valid, false);

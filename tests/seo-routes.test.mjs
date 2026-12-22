@@ -18,7 +18,7 @@ const expectedRedirects = new Map([
     .map((slug) => [`/pages/${slug}.html`, `/pages/${slug}`]),
   ...['opening', 'banquet', 'tourism', 'funeral', 'groundbreaking', 'festival-retail', 'temple', 'school', 'performance']
     .map((slug) => [`/gallery/${slug}.html`, `/gallery/${slug}`]),
-  ...['dragon-lion-dance-performance', 'lion-dance-performance', 'opening-lion-dance', 'company-event-lion-dance', 'year-end-party-lion-dance', 'lion-dance-price-guide']
+  ...['dragon-lion-dance-performance', 'lion-dance-performance', 'opening-lion-dance', 'company-event-lion-dance', 'year-end-party-lion-dance', 'lion-dance-price-guide', 'new-year-lion-dance', 'groundbreaking-lion-dance']
     .map((slug) => [`/landing/${slug}.html`, `/landing/${slug}`])
 ]);
 

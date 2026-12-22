@@ -88,6 +88,14 @@ SEO landing pages (`src/landing/`; share `_includes/landing-body.njk`, content i
 - `/landing/company-event-lion-dance`
 - `/landing/year-end-party-lion-dance`
 - `/landing/lion-dance-price-guide`
+- `/landing/new-year-lion-dance`
+- `/landing/groundbreaking-lion-dance`
+
+Landing FAQs (visible text and `FAQPage` schema) come from `_data/landingFaq.js`; the price guide uses `_data/priceFaq.js`.
+
+`/404` (`src/404.html`, noindex) is served by Netlify for unknown URLs.
+
+Google Ads: the tag ID and conversion labels live in `src/_data/ads.json`. Empty labels mean no conversion is reported.
 
 Internal tools (`noindex, nofollow`, no Google tag):
 

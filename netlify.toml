@@ -230,3 +230,15 @@
   to = "/landing/lion-dance-price-guide"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/landing/new-year-lion-dance.html"
+  to = "/landing/new-year-lion-dance"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/landing/groundbreaking-lion-dance.html"
+  to = "/landing/groundbreaking-lion-dance"
+  status = 301
+  force = true

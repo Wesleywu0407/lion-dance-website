@@ -47,7 +47,7 @@ export function normalizeInquiry(input = {}) {
 
 export function validateInquiry(value) {
   const errors = {};
-  ['name', 'eventCity', 'eventType', 'message'].forEach((field) => {
+  ['name', 'eventCity', 'eventType'].forEach((field) => {
     if (!value[field]) errors[field] = 'required';
   });
 

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  {% set pageSeo = seo["landing-groundbreaking-lion-dance"] %}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  {% include "seo-meta.njk" %}
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://nansiengtaiwan.com/landing/groundbreaking-lion-dance">
+  <meta property="og:site_name" content="臺灣南仙龍獅體育會">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nansiengtaiwan.com/landing/groundbreaking-lion-dance">
+  {% include "fonts.njk" %}
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../favicon-180.png">
+  <meta name="theme-color" content="#181311">
+  <link rel="stylesheet" href="../css/style.css?v=20261222-leads1">
+  <link rel="stylesheet" href="../css/pages/landing.css?v=20261222-leads1">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://nansiengtaiwan.com/landing/groundbreaking-lion-dance#webpage",
+      "url": "https://nansiengtaiwan.com/landing/groundbreaking-lion-dance",
+      "name": {{ pageSeo.title | jsonScript | safe }},
+      "description": {{ pageSeo.description | jsonScript | safe }},
+      "inLanguage": "zh-Hant",
+      "isPartOf": {
+        "@id": "https://nansiengtaiwan.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://nansiengtaiwan.com/landing/groundbreaking-lion-dance#breadcrumb"
+      },
+      "about": {
+        "@id": "https://nansiengtaiwan.com/landing/groundbreaking-lion-dance#service"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://nansiengtaiwan.com/landing/groundbreaking-lion-dance#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首頁",
+          "item": "https://nansiengtaiwan.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "動土上樑舞獅表演",
+          "item": "https://nansiengtaiwan.com/landing/groundbreaking-lion-dance"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://nansiengtaiwan.com/landing/groundbreaking-lion-dance#service",
+      "name": "動土上樑舞獅表演",
+      "description": "為建案動土、工程開工、上樑與落成典禮安排祥獅獻瑞、雷鳴戰鼓、點睛與祝福橋段，配合吉時與典禮流程演出。",
+      "serviceType": "動土上樑舞獅表演",
+      "url": "https://nansiengtaiwan.com/landing/groundbreaking-lion-dance",
+      "provider": {
+        "@id": "https://nansiengtaiwan.com/#localbusiness"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "臺灣"
+      },
+      "audience": [
+        {
+          "@type": "Audience",
+          "audienceType": "建案動土"
+        },
+        {
+          "@type": "Audience",
+          "audienceType": "工程開工"
+        },
+        {
+          "@type": "Audience",
+          "audienceType": "上樑典禮"
+        },
+        {
+          "@type": "Audience",
+          "audienceType": "落成啟用"
+        }
+      ],
+      "availableLanguage": [
+        "zh-Hant"
+      ]
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">{{ landingFaq["groundbreaking-lion-dance"] | faqJsonLd | safe }}</script>
+  {% include "business-jsonld.njk" %}
+</head>
+<body class="landing-page">
+  {% set landingPage = landing["groundbreaking-lion-dance"] %}
+  <div class="page-shell">
+    {% include "header.njk" %}
+
+    <main id="main-content">
+      {% set lp = {
+        crumb: "動土上樑舞獅表演",
+        points: landingPage.blocks,
+        contactHref: "/pages/contact?eventType=groundbreaking&service=item-auspicious-lion&source=landing-groundbreaking",
+        ctaTitle: landingPage.ctaTitle,
+        ctaText: landingPage.ctaText,
+        faq: landingFaq[landingPage.key],
+        photos: [
+      { img: "%E5%8B%95%E5%9C%9F%E4%B8%8A%E6%A8%91/491999269_122231993396217220_4508587712992752650_n", alt: "五頭不同顏色的醒獅在新建工程開工動土大典吐出祝賀布條", w: 720, h: 509, caption: "新建工程開工動土大典・五獅獻瑞" },
+      { img: "%E5%8B%95%E5%9C%9F%E4%B8%8A%E6%A8%91/%E5%8B%95%E5%9C%9F%E9%96%8B%E5%A0%B4%E6%88%B0%E9%BC%93", alt: "南仙戰鼓隊在動土典禮現場擊鼓開場", w: 720, h: 406, caption: "動土典禮・戰鼓開場" },
+      { img: "%E5%8B%95%E5%9C%9F%E4%B8%8A%E6%A8%91/%E7%A5%A5%E7%8D%85%E4%B8%8A%E6%A8%91", alt: "兩頭金色醒獅在上樑典禮展開福地鴻基與上樑大吉對聯", w: 444, h: 720, caption: "上樑典禮・祥獅吐聯" }
+        ]
+      } %}
+      {% include "landing-body.njk" %}
+    </main>
+
+    {% include "footer.njk" %}
+  </div>
+  <script src="../backend-config.js?v=20260728-bp1"></script>
+  <script src="../script.js?v=20261222-leads1" defer></script>
+</body>
+</html>

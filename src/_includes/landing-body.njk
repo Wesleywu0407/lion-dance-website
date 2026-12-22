@@ -6,6 +6,7 @@
       lp.contactHref— 表單洽詢連結（含 source，保留廣告來源追蹤）
       lp.photos     — 3 張實況照 [{img, alt, w, h, caption}]；第 1 張當 hero（LCP），其餘放實況區
       lp.ctaTitle / lp.ctaText — 最後一段洽詢文案
+      lp.faq / lp.faqTitle — 常見問題 {items} 與（選填）標題；頁面需另外輸出同一份 FAQPage
       lp.sceneTitle — （選填）實況區標題，預設「{crumb}實況」
     閱讀順序依「搜尋進站的客人怎麼做決定」：
       確認你有做 + 怎麼聯絡（hero）→ 適不適合我的活動（重點）→ 看真的現場（實況）
@@ -74,6 +75,16 @@
     <div class="reveal">
       <h2 id="lp-prep-title" class="lp-section-title">詢價前準備這 6 項資料</h2>
       <p>不用先決定表演細節；資訊越完整，我們越能快速確認檔期、編制與交通安排。直接把這幾項貼到 LINE 就可以。</p>
+      <div class="lp-template">
+        <pre id="lp-inquiry-template">您好，想詢問{{ lp.inquiry or "舞獅演出" }}：
+活動日期與時間：
+活動地點：
+活動類型：
+場地（室內／戶外）：
+預算（可不填）：</pre>
+        <button class="button button-secondary" type="button" data-copy-template="lp-inquiry-template" hidden>複製詢價範本</button>
+        <p class="lp-template-status" data-copy-status role="status"></p>
+      </div>
     </div>
     <ol class="lp-prep-list reveal">
       <li><strong>活動日期與時段</strong><span>日期未定也可先提供月份或候選日期</span></li>
@@ -86,12 +97,12 @@
   </div>
 </section>
 
-{% if lp.priceFaq %}
-<section class="lp-faq" aria-labelledby="price-faq-title">
+{% if lp.faq %}
+<section class="lp-faq" aria-labelledby="lp-faq-title">
   <div class="lp-shell lp-faq-grid">
-    <h2 id="price-faq-title" class="lp-section-title reveal">舞獅表演報價常見問題</h2>
+    <h2 id="lp-faq-title" class="lp-section-title reveal">{{ lp.faqTitle or (lp.crumb + "常見問題") }}</h2>
     <div class="lp-faq-list">
-      {% for item in priceFaq.items %}
+      {% for item in lp.faq.items %}
       <details class="lp-faq-item">
         <summary>{{ item.question | escape }}</summary>
         <p>{{ item.answer | escape }}</p>

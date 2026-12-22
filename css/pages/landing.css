@@ -357,7 +357,35 @@
   line-height: 1.7;
 }
 
-/* ── 報價常見問題（只有報價指南頁）── */
+/* 直式照片裁切時保留獅頭 */
+.lp-scene-grid img {
+  object-position: center 18%;
+}
+
+/* 可複製的詢價範本 */
+.lp-template {
+  max-width: 26em;
+  margin-top: 24px;
+}
+
+.lp-template pre {
+  margin: 0 0 16px;
+  padding: 0 0 0 16px;
+  border-left: 2px solid var(--gold);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 0.9375rem;
+  line-height: 1.9;
+  white-space: pre-wrap;
+}
+
+.lp-prep-grid .lp-template .lp-template-status {
+  min-height: 1.9em;
+  margin: 8px 0 0;
+  font-size: 0.875rem;
+}
+
+/* ── 常見問題 ── */
 .lp-faq {
   padding-bottom: var(--lp-gap);
 }

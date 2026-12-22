@@ -109,7 +109,7 @@ module.exports = function (eleventyConfig) {
   });
 
   // Google Ads (gtag.js) — injected into every built page's <head>.
-  const GOOGLE_ADS_ID = 'AW-18421882465';
+  const GOOGLE_ADS_ID = require('./src/_data/ads.json').googleAdsId;
   const GOOGLE_ADS_SNIPPET = [
     '<!-- Google tag (gtag.js) -->',
     `<script async src="https://www.googletagmanager.com/gtag/js?id=${GOOGLE_ADS_ID}"></script>`,

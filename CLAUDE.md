@@ -10,7 +10,7 @@ This file is the short router for future Claude/Codex-style agents. Keep it unde
 - Edit these: `src/` (pages, `_includes/`, `_data/`, `script.js.njk`), plus `css/`, `images/`, `assets/`, `models/` — those four are passthrough-copied from the project root and ARE live source.
 - Do NOT edit: `_site/` (build output; wiped and regenerated on every build).
 - Local preview: `npm run serve` (Eleventy dev server, http://localhost:8080). Internal links are extensionless (`/gallery/banquet`); this server and Netlify resolve them to `.html`, but `python3 -m http.server` does not — nav links and the intro-page iframe 404 there.
-- After changing CSS or `assets/js/*`, bump the `?v=` token on the `<link>`/`<script>` tags in every `src/**/*.html` that loads the changed file (shared token today: `20261108-polish1`). The build bundles `css/style.css` and its `@import`s into one file, so the `?v=` on those `@import`s never reaches production; the HTML token is the one that matters.
+- After changing CSS or `assets/js/*`, bump the `?v=` token on the `<link>`/`<script>` tags in every `src/**/*.html` that loads the changed file (shared token today: `20261222-leads1`). The build bundles `css/style.css` and its `@import`s into one file, so the `?v=` on those `@import`s never reaches production; the HTML token is the one that matters.
 
 ## Read First
 

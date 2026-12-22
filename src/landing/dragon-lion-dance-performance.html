@@ -16,8 +16,8 @@
   <link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="../favicon-180.png">
   <meta name="theme-color" content="#181311">
-  <link rel="stylesheet" href="../css/style.css?v=20261108-polish1">
-  <link rel="stylesheet" href="../css/pages/landing.css?v=20261108-polish1">
+  <link rel="stylesheet" href="../css/style.css?v=20261222-leads1">
+  <link rel="stylesheet" href="../css/pages/landing.css?v=20261222-leads1">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -104,6 +104,8 @@
   ]
 }
   </script>
+  <script type="application/ld+json">{{ landingFaq["dragon-lion-dance-performance"] | faqJsonLd | safe }}</script>
+  {% include "business-jsonld.njk" %}
 </head>
 <body class="landing-page">
   {% set landingPage = landing["dragon-lion-dance-performance"] %}
@@ -117,7 +119,7 @@
         contactHref: "/pages/contact?source=landing-dragon-lion",
         ctaTitle: landingPage.ctaTitle,
         ctaText: landingPage.ctaText,
-        priceFaq: false,
+        faq: landingFaq[landingPage.key],
         photos: [
       { img: "%E7%A5%A5%E9%BE%8D%E6%90%B6%E7%8F%A0", alt: "祥龍搶珠舞龍廟會演出", w: 720, h: 503, caption: "祥龍搶珠舞龍演出" },
       { img: "%E7%A5%A5%E7%8D%85%E7%8D%BB%E7%91%9E", alt: "祥獅獻瑞開幕舞獅採青表演", w: 720, h: 540, caption: "祥獅獻瑞舞獅表演" },
@@ -130,6 +132,6 @@
     {% include "footer.njk" %}
   </div>
   <script src="../backend-config.js?v=20260728-bp1"></script>
-  <script src="../script.js?v=20261108-polish1" defer></script>
+  <script src="../script.js?v=20261222-leads1" defer></script>
 </body>
 </html>

@@ -16,8 +16,8 @@
   <link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="../favicon-180.png">
   <meta name="theme-color" content="#181311">
-  <link rel="stylesheet" href="../css/style.css?v=20261108-polish1">
-  <link rel="stylesheet" href="../css/pages/landing.css?v=20261108-polish1">
+  <link rel="stylesheet" href="../css/style.css?v=20261222-leads1">
+  <link rel="stylesheet" href="../css/pages/landing.css?v=20261222-leads1">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -96,6 +96,8 @@
   ]
 }
   </script>
+  <script type="application/ld+json">{{ landingFaq["opening-lion-dance"] | faqJsonLd | safe }}</script>
+  {% include "business-jsonld.njk" %}
 </head>
 <body class="landing-page">
   {% set landingPage = landing["opening-lion-dance"] %}
@@ -106,14 +108,14 @@
       {% set lp = {
         crumb: "開幕舞獅表演",
         points: landingPage.blocks,
-        contactHref: "/pages/contact?eventType=opening&amp;service=item-auspicious-lion&amp;source=landing-opening",
+        contactHref: "/pages/contact?eventType=opening&service=item-auspicious-lion&source=landing-opening",
         ctaTitle: landingPage.ctaTitle,
         ctaText: landingPage.ctaText,
-        priceFaq: false,
+        faq: landingFaq[landingPage.key],
         photos: [
-      { img: "%E9%96%8B%E5%B9%95%E9%96%8B%E5%B7%A5/%E9%96%8B%E5%B9%95%E7%86%B1%E5%A0%B4", alt: "紅色醒獅開幕熱場表演", w: 720, h: 540, caption: "醒獅開幕熱場，帶動現場氣氛" },
+      { img: "%E9%96%8B%E5%B9%95%E9%96%8B%E5%B7%A5/%E7%BE%8E%E7%A6%8F%E9%A3%9F%E9%9B%86", alt: "兩頭醒獅在店面開幕現場展開吉祥對聯，民眾圍觀", w: 720, h: 540, caption: "店面開幕・祥獅吐聯" },
       { img: "%E9%96%8B%E5%B9%95%E9%96%8B%E5%B7%A5/%E7%A5%A5%E7%8D%85%E9%96%8B%E5%B8%82", alt: "祥獅開市品牌開幕慶典表演", w: 720, h: 540, caption: "品牌開市儀式祥獅獻瑞" },
-      { img: "%E9%96%8B%E5%B9%95%E9%96%8B%E5%B7%A5/%E7%BE%8E%E7%A6%8F%E9%A3%9F%E9%9B%86", alt: "店面開幕醒獅剪綵活動演出", w: 720, h: 540, caption: "店面開幕剪綵與祥獅獻瑞" }
+      { img: "%E9%96%8B%E5%B9%95%E9%96%8B%E5%B7%A5/%E9%96%8B%E5%B9%95%E7%86%B1%E5%A0%B4", alt: "南仙戰鼓隊在開幕活動門口擊鼓熱場", w: 720, h: 540, caption: "開幕戰鼓熱場" }
         ]
       } %}
       {% include "landing-body.njk" %}
@@ -122,6 +124,6 @@
     {% include "footer.njk" %}
   </div>
   <script src="../backend-config.js?v=20260728-bp1"></script>
-  <script src="../script.js?v=20261108-polish1" defer></script>
+  <script src="../script.js?v=20261222-leads1" defer></script>
 </body>
 </html>

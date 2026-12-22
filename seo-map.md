@@ -1,24 +1,31 @@
 # SEO Map
 
-| Page | Target Keyword | Title | Canonical | Status |
-|---|---|---|---|---|
-| / | 舞龍舞獅表演團隊 | 臺灣南仙龍獅體育會｜專業舞龍舞獅表演團隊 | https://nansiengtaiwan.com/ | Done |
-| /pages/about | 舞龍舞獅表演團隊 | 關於我們｜臺灣南仙龍獅體育會舞龍舞獅表演團隊 | https://nansiengtaiwan.com/pages/about | Done |
-| /pages/services | 舞龍舞獅表演項目 | 表演項目｜舞龍舞獅、祥獅獻瑞、戰鼓演出服務 | https://nansiengtaiwan.com/pages/services | Done |
-| /gallery/ | 舞龍舞獅活動案例 | 活動案例｜舞龍舞獅表演、開幕活動與廟會慶典紀錄 | https://nansiengtaiwan.com/gallery/ | Done |
-| /pages/contact | 預約舞龍舞獅表演 | 聯絡我們｜預約舞龍舞獅表演與活動演出 | https://nansiengtaiwan.com/pages/contact | Done |
-| /gallery/opening | 開幕活動舞龍舞獅案例 | 開幕活動案例｜舞龍舞獅與祥獅獻瑞表演紀錄 | https://nansiengtaiwan.com/gallery/opening | Done |
-| /gallery/temple | 廟會慶典演出案例 | 廟會慶典案例｜舞龍舞獅與民俗藝陣演出 | https://nansiengtaiwan.com/gallery/temple | Done |
-| /gallery/banquet | 春酒尾牙舞龍舞獅案例 | 春酒尾牙案例｜企業活動舞龍舞獅表演 | https://nansiengtaiwan.com/gallery/banquet | Done |
-| /gallery/festival-retail | 百貨春節活動舞龍舞獅案例 | 百貨春節案例｜商場活動舞龍舞獅與祥獅獻瑞 | https://nansiengtaiwan.com/gallery/festival-retail | Done |
-| /gallery/groundbreaking | 動土上樑舞獅案例 | 動土上樑案例｜開工儀式舞獅與戰鼓演出 | https://nansiengtaiwan.com/gallery/groundbreaking | Done |
-| /gallery/funeral | 追思儀式文化演出案例 | 追思儀式案例｜莊重醒獅與傳統文化表演 | https://nansiengtaiwan.com/gallery/funeral | Done |
-| /gallery/performance | 展演服務舞龍舞獅案例 | 展演服務案例｜舞台演出、節目錄影與品牌合作 | https://nansiengtaiwan.com/gallery/performance | Done |
-| /gallery/school | 校園活動舞龍舞獅案例 | 校園活動案例｜舞龍舞獅文化推廣與表演 | https://nansiengtaiwan.com/gallery/school | Done |
-| /gallery/tourism | 觀光活動舞龍舞獅案例 | 觀光活動案例｜舞龍舞獅與文化表演紀錄 | https://nansiengtaiwan.com/gallery/tourism | Done |
-| /landing/dragon-lion-dance-performance | 舞龍舞獅表演 | 舞龍舞獅表演｜臺灣南仙龍獅體育會 | https://nansiengtaiwan.com/landing/dragon-lion-dance-performance | Done |
-| /landing/lion-dance-performance | 舞獅表演 | 舞獅表演｜祥獅獻瑞、開幕活動與節慶演出 | https://nansiengtaiwan.com/landing/lion-dance-performance | Done |
-| /landing/opening-lion-dance | 開幕舞獅表演 | 開幕舞獅表演｜祥獅獻瑞與開工開幕儀式 | https://nansiengtaiwan.com/landing/opening-lion-dance | Done |
-| /landing/company-event-lion-dance | 企業活動舞獅表演 | 企業活動舞獅表演｜春酒尾牙、品牌活動與商演服務 | https://nansiengtaiwan.com/landing/company-event-lion-dance | Done |
-| /landing/year-end-party-lion-dance | 尾牙舞獅表演 | 尾牙春酒舞獅表演｜企業尾牙節目、戰鼓開場與醒獅祝福 | https://nansiengtaiwan.com/landing/year-end-party-lion-dance | Done |
-| /landing/lion-dance-price-guide | 舞獅表演價格 | 舞獅表演價格與報價指南｜影響費用的因素與詢價方式 | https://nansiengtaiwan.com/landing/lion-dance-price-guide | Done |
+Generated from `src/_data/seo/*.json` (2026-12-22). Those files are the source of truth.
+
+| Page | Title |
+|---|---|
+| /gallery/banquet | 尾牙春酒舞獅案例照片｜戰鼓開場、醒獅跳樁 |
+| /gallery/festival-retail | 百貨春節舞獅案例照片｜商場新春、週年慶演出 |
+| /gallery/funeral | 追思儀式靈獅案例｜莊重的送行與告別演出 |
+| /gallery/groundbreaking | 動土上樑舞獅案例照片｜建案開工、上樑典禮 |
+| /gallery/ | 舞龍舞獅活動案例｜開幕、尾牙、動土、廟會現場照片 |
+| /gallery/opening | 開幕舞獅案例照片｜店面開幕、開市祈福、剪綵 |
+| /gallery/performance | 大型展演舞獅案例｜世壯運閉幕、文化祭、廣告拍攝 |
+| /gallery/school | 校園舞獅與鼓藝教學案例｜社團交流、文化推廣 |
+| /gallery/temple | 廟會繞境舞獅案例照片｜神明祝壽、戰鼓、三太子 |
+| /gallery/tourism | 觀光活動舞獅案例照片｜國際交流、文化節演出 |
+| / | 舞龍舞獅表演團隊｜台北・全台開幕、尾牙、廟會｜臺灣南仙 |
+| /landing/company-event-lion-dance | 企業活動舞獅表演｜品牌發表、年會、家庭日節目 |
+| /landing/dragon-lion-dance-performance | 舞龍舞獅表演｜祥龍搶珠、祥獅獻瑞、戰鼓｜全台出團 |
+| /landing/groundbreaking-lion-dance | 動土上樑舞獅表演｜建案開工典禮、戰鼓、祥獅吐聯 |
+| /landing/lion-dance-performance | 舞獅表演｜祥獅獻瑞、採青、梅花樁獅｜台北出發全台出團 |
+| /landing/lion-dance-price-guide | 舞獅表演價格怎麼算？費用因素與報價方式｜臺灣南仙 |
+| /landing/new-year-lion-dance | 新春開工舞獅表演｜公司開工採青、財神、百貨走春 |
+| /landing/opening-lion-dance | 開幕舞獅表演｜點睛、採青、剪綵流程與預約｜臺灣南仙 |
+| /landing/year-end-party-lion-dance | 尾牙春酒舞獅表演｜戰鼓開場、醒獅跳樁、財神賀喜 |
+| /pages/about | 關於臺灣南仙｜2012 年創立的台北舞龍舞獅團隊 |
+| /pages/contact | 預約舞龍舞獅演出｜LINE、電話、線上詢價｜臺灣南仙 |
+| /pages/dragon-lion-introduction | 舞龍舞獅的由來與意義｜點睛、採青、舞龍舞獅差異 |
+| /pages/privacy | 隱私政策｜臺灣南仙龍獅體育會 |
+| /pages/services | 舞龍舞獅表演項目｜祥獅獻瑞、戰鼓、財神、三太子 |
+| /pages/temple-festival-planning | 廟會活動策劃｜陣頭編排、遶境、神明聖誕一條龍規劃 |

@@ -16,8 +16,8 @@
   <link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="../favicon-180.png">
   <meta name="theme-color" content="#181311">
-  <link rel="stylesheet" href="../css/style.css?v=20261108-polish1">
-  <link rel="stylesheet" href="../css/pages/landing.css?v=20261108-polish1">
+  <link rel="stylesheet" href="../css/style.css?v=20261222-leads1">
+  <link rel="stylesheet" href="../css/pages/landing.css?v=20261222-leads1">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -96,6 +96,8 @@
   ]
 }
   </script>
+  <script type="application/ld+json">{{ landingFaq["company-event-lion-dance"] | faqJsonLd | safe }}</script>
+  {% include "business-jsonld.njk" %}
 </head>
 <body class="landing-page">
   {% set landingPage = landing["company-event-lion-dance"] %}
@@ -106,10 +108,10 @@
       {% set lp = {
         crumb: "企業活動舞獅表演",
         points: landingPage.blocks,
-        contactHref: "/pages/contact?eventType=company&amp;source=landing-company",
+        contactHref: "/pages/contact?eventType=company&source=landing-company",
         ctaTitle: landingPage.ctaTitle,
         ctaText: landingPage.ctaText,
-        priceFaq: false,
+        faq: landingFaq[landingPage.key],
         photos: [
       { img: "%E6%98%A5%E9%85%92%E5%B0%BE%E7%89%99/%E5%B0%BE%E7%89%998%E9%9A%BB%E7%8D%85%E8%B7%B3%E6%A8%81%E6%BC%94%E5%87%BA", alt: "尾牙八隻醒獅跳樁大型演出", w: 720, h: 502, caption: "尾牙晚會八獅跳樁大型演出" },
       { img: "%E6%98%A5%E9%85%92%E5%B0%BE%E7%89%99/%E8%81%AF%E6%AD%A1%E6%99%9A%E6%9C%83%E6%88%B0%E9%BC%93%E6%BC%94%E5%87%BA", alt: "雷鳴戰鼓聯歡晚會演出", w: 720, h: 403, caption: "聯歡晚會雷鳴戰鼓開場" },
@@ -122,6 +124,6 @@
     {% include "footer.njk" %}
   </div>
   <script src="../backend-config.js?v=20260728-bp1"></script>
-  <script src="../script.js?v=20261108-polish1" defer></script>
+  <script src="../script.js?v=20261222-leads1" defer></script>
 </body>
 </html>
